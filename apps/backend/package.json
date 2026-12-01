@@ -11,21 +11,21 @@
     "dev": "tsc --watch"
   },
   "dependencies": {
+    "@fastify/static": "^10.1.12",
     "@nestjs/common": "12.2.0",
     "@nestjs/core": "12.2.0",
     "@nestjs/platform-fastify": "12.2.0",
-    "@prisma/client": "7.10.1",
     "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
     "fastify": "5.12.7",
-    "@fastify/static": "10.1.12",
     "pg": "8.16.3",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2"
   },
   "devDependencies": {
-    "prisma": "7.10.1",
-    "@types/pg": "8.23.1",
     "@types/node": "24.10.1",
+    "@types/pg": "8.23.1",
+    "prisma": "7.10.1",
     "typescript": "7.0.2"
   },
   "engines": {
